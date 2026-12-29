@@ -40,10 +40,14 @@ function fd_create_customer_role() {
     );
 }
 
-register_activation_hook(__FILE__, 'fd_create_customer_role');
 
 function fd_init() {
     
 }
 
 add_action('plugins_loaded', 'fd_init');
+register_activation_hook(__FILE__, 'fd_create_customer_role');
+register_activation_hook(__FILE__, 'fd_add_capabilities');
+
+require_once FD_PLUGIN_PATH . 'admin/dashboard.php';
+require_once FD_PLUGIN_PATH . 'admin/fountains.php';
