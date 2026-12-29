@@ -18,6 +18,7 @@ define('FD_PLUGIN_URL', plugin_dir_url(__FILE__));
 require_once FD_PLUGIN_PATH . 'includes/post-types.php';
 require_once FD_PLUGIN_PATH . 'includes/permissions.php';
 require_once FD_PLUGIN_PATH . 'includes/functions.php';
+require_once FD_PLUGIN_PATH . 'admin/admin.php';
 
 // Plugin initialiseren
 function fd_init() {
